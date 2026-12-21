@@ -1,5 +1,5 @@
 # Graytide game server, in three files
-
+ 
 These three files put Graytide online as a website, with online play, from one address. Anyone you send the link to
 plays in their phone's browser, on any Claude account or none. It runs free on Cloudflare.
 
