@@ -1,0 +1,17 @@
+# Graytide's game server on Cloudflare Workers (the free plan is enough). See README.md.
+# worker.mjs serves the game and runs online play at /r/..., so friends need only one link.
+name = "graytide"
+main = "worker.mjs"
+compatibility_date = "2025-06-01"
+
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "GameRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]
+
+# no request logs: the relay keeps nothing about the games or the players
+[observability]
+enabled = false
