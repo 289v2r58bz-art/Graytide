@@ -1,5 +1,5 @@
 # Graytide game server, in three files
- 
+
 These three files put Graytide online as a website, with online play, from one address. Anyone you send the link to
 plays in their phone's browser, on any Claude account or none. It runs free on Cloudflare.
 
@@ -46,4 +46,3 @@ Cloudflare redeploys by itself. Games in progress drop for a moment and reconnec
 On Cloudflare's free plan, nothing. Online play uses Durable Objects, which the free plan includes with daily limits.
 A day's limit covers several hours of four-player games. If it runs out, new online games can't connect until it
 resets at midnight UTC. See https://developers.cloudflare.com/durable-objects/platform/pricing/.
- 
